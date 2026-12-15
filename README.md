@@ -223,6 +223,7 @@ La base de datos estará formada por diferentes tablas relacionadas entre sí:
 | Repositorio de GitHub | https://github.com/yercasgom/Proyecto-Zentria |
 | Página web del proyecto | https://yercasgom.github.io/Proyecto-Zentria/ |
 | Entorno de desarrollo local | http://localhost/seguros |
+| Presupuesto orientativo | https://docs.google.com/spreadsheets/d/1S-Cl01brXNx7fgM_NPHgKOEoCDfUQ3zmb6XVMqFAu5I/edit?gid=0#gid=0 |
 
 ---
 
