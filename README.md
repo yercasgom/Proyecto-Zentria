@@ -218,9 +218,9 @@ La base de datos estará formada por diferentes tablas relacionadas entre sí:
 
 | Recurso | Enlace |
 |---|---|
-| Tablero de Jira | Pendiente de añadir enlace |
+| Tablero de Jira |https://iestriana-team-zy4q7ekc.atlassian.net/jira/software/projects/KAN/list?jql=project+%3D+KAN+ORDER+BY+cf%5B10019%5D+ASC&atlOrigin=eyJpIjoiODAxZTZiNjY5MzhlNDkyZGE1ZTI4M2QxMGJkM2JhZDciLCJwIjoiaiJ9 |
 | Prototipo de Figma | Pendiente de añadir enlace |
-| Repositorio de GitHub | Pendiente de añadir enlace |
+| Repositorio de GitHub | https://github.com/yercasgom/Proyecto-Zentria |
 | Página web del proyecto | Pendiente de publicación |
 | Entorno de desarrollo local | http://localhost/seguros |
 
